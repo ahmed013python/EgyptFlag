@@ -1,7 +1,6 @@
 # 🇪🇬 رسم علم مصر ببايثون (Egypt Flag in Python)
 
-<img width="319" height="234" alt="egypt" src="https://github.com/user-attachments/assets/e4e47f96-0783-457d-a536-c306e7e74424" />
-
+![علم مصر](https://wikimedia.org)
 
 أهلاً بيك في مشروع رسم علم مصر بلغة بايثون! 🇪🇬  
 المشروع ده معمول بأساسيات بايثون وبأسلوب بسيط جداً عشان يرسم علم مصر بألوانه التلاتة (الأحمر والأبيض والأسود) ومعاهم النسر الذهبي في النص، من غير ما تحتاج تحمل أي مكتبات خارجية أو تتعب نفسك في إعدادات معقدة.
@@ -22,18 +21,14 @@
 
 1. **نزل المشروع (Clone):**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/ahmed013python/EgyptFlag
    ```
    *(متنساش تغير اسم الريبو في اللينك ده لو سميته اسم تاني)*
 
-2. **ادخل جوه فولدر المشروع:**
-   ```bash
-   cd Egypt-Flag-Python
-   ```
 
 3. **شغل الكود:**
    ```bash
-   python flag.py
+   python egypt_flag.py
    ```
 
 ---
