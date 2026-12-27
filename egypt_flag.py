@@ -29,7 +29,7 @@ start_x = -225
 start_y = 150
 
 # 1. اللون الأحمر (فوق)
-draw_rectangle("#CE1126", start_x, start_y, flag_width, stripe_height)
+draw_rectangle("#FF0000", start_x, start_y, flag_width, stripe_height)
 
 # 2. اللون الأبيض (في النص)
 draw_rectangle("#FFFFFF", start_x, start_y - stripe_height, flag_width, stripe_height)
